@@ -1,2 +1,5 @@
-.gradle/
-build/
+# .gradle/
+# Gradle wrapper and distribution files
+gradle-8.7.zip
+gradle/
+*.jar
